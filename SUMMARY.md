@@ -16,25 +16,25 @@ get_summary(kb,evidence_id_list,target=("type_name",("Disease", "MESH:D012871", 
                      
                      
 - **target (searching for...)**
-    - <span data-color="#ef476f">a single entity</span>
+    - a single entity
         ```python
         - ("type_id_name", ("SNP","#RS:4925" ,"rs4925"))
         - ("type_name", ("SNP", "rs4925"))
         - ("type_id", ("SNP", "#RS:4925"))
         ```
-    - [color=#ffd166] a single pair with two entities
+    - a single pair with two entities
         ```python
         - target=("type_id_name",("Disease", "MESH:D012871", "skin lesions"),"type_id",("SNP", "#RS:4925"))
         ```
-    - [color=#06d6a0] a PMID
+    - a PMID
         ```python
         - "22494505"
         ```
-    - [color=#118ab2] a singe entity + PMID
+    - a singe entity + PMID
         ```python
         - ("type_name",("Disease", "MESH:D012871", "skin lesions"),"23644288")
         ```
-    - [color=#073b4c] a single pair with two entities + PMID
+    - a single pair with two entities + PMID
         ```python
         - ("type_name",("SNP", "RS#:4925", "rs4925"),"type_id",("Disease", "MESH:D012871", "skin lesions"),"29323258")
         ```
