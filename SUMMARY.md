@@ -16,7 +16,7 @@ get_summary(kb,evidence_id_list,target=("type_name",("Disease", "MESH:D012871", 
                      
                      
 - **target (searching for...)**
-    - ![color=#ef476f] a single entity
+    - ![#ef476f] a single entity
         ```python
         - ("type_id_name", ("SNP","#RS:4925" ,"rs4925"))
         - ("type_name", ("SNP", "rs4925"))
@@ -24,7 +24,7 @@ get_summary(kb,evidence_id_list,target=("type_name",("Disease", "MESH:D012871", 
         ```
     - [color=#ffd166] a single pair with two entities
         ```python
-        - target=("type_id_name",("Disease", MESH:D012871 "skin lesions"),"type_id",("SNP", "#RS:4925"))
+        - target=("type_id_name",("Disease", "MESH:D012871", "skin lesions"),"type_id",("SNP", "#RS:4925"))
         ```
     - [color=#06d6a0] a PMID
         ```python
