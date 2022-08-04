@@ -16,7 +16,7 @@ get_summary(kb,evidence_id_list,target=("type_name",("Disease", "MESH:D012871", 
                      
                      
 - **target (searching for...)**
-    - <span data-color="#ef476f">Red</span>a single entity</span>
+    - <span data-color="#ef476f">a single entity</span>
         ```python
         - ("type_id_name", ("SNP","#RS:4925" ,"rs4925"))
         - ("type_name", ("SNP", "rs4925"))
