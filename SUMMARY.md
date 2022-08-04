@@ -44,4 +44,5 @@ get_summary(kb,evidence_id_list,target=("type_name",("Disease", "MESH:D012871", 
 <img width="1115" alt="Screen Shot 2022-08-04 at 3 59 21 PM" src="https://user-images.githubusercontent.com/81632872/182795348-dee9f288-2e22-4feb-8633-8b6326f1d0e9.png">
 
     2. hypertext summary with corresponding coloring and emphasis
-    ![](https://i.imgur.com/8RqIOuW.png =1300x100)
+<img width="1310" alt="Screen Shot 2022-08-04 at 4 00 32 PM" src="https://user-images.githubusercontent.com/81632872/182795596-adc22524-0037-4f2c-a4ae-32ba72d55b34.png">
+
